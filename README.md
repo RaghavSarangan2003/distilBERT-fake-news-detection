@@ -31,16 +31,16 @@ Each sample contains:
   - HTML tag removal  
   - URL removal  
   - Whitespace normalization  
-- Removed very short articles (< 30 words)
-- **Removed duplicate articles based on full text**
+- Removed 1505 very short articles (< 30 words)
+- Removed 8291 duplicate articles based on full text (~12% of raw data)
 - Combined title and article text into a single input sequence
 
 ### Final dataset statistics
-- ~61,700 unique articles after deduplication
+- 61,741 unique articles after deduplication
 - Train / Validation / Test split:
-  - Train: ~80%
-  - Validation: ~10%
-  - Test: ~10%
+  - Train: 49392 articles (~80%)
+  - Validation: 6174 articles (~10%)
+  - Test: 6175 articles (~10%)
 - Stratified splits to preserve class balance
 
 ---
@@ -61,7 +61,7 @@ The following visualization shows:
 ### After Preprocessing & Deduplication
 
 After cleaning and deduplication:
-- Duplicate articles removed (~12%)
+- Duplicate articles removed
 - Cleaner text-length distribution
 - Class balance preserved
 
@@ -170,6 +170,26 @@ python src/predict.py
 ```
 ---
 
+## Data Source
+
+An open source dataset from Kaggle was used.
+
+Link: https://www.kaggle.com/datasets/saurabhshahane/fake-news-classification
+
+---
+## Why This Project Matters
+
+Fake news detection is a real-world NLP problem with significant social impact.
+This project demonstrates how modern Transformer-based models can be applied responsibly by:
+- Preventing data leakage
+- Handling duplicate samples
+- Evaluating on unseen data
+- Documenting limitations transparently
+
+The pipeline mirrors industry and research practices used in applied NLP systems.
+
+
+---
 ## Limitations
 - The model is trained on full news articles, not headline-only inputs.
 - Very short or clickbait-style headlines may lead to overconfident predictions.
@@ -190,7 +210,8 @@ These limitations are common in real-world NLP systems and are documented intent
 - tqdm
 ---
 ## Author
-Raghav Sarangan
+
+Raghav Sarangan 
 
 B.E. Computer Science Engineering
 
