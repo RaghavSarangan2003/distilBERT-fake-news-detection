@@ -162,7 +162,7 @@ python src/train.py
 ```
 3. Evaluate on the test set
 ```bash
-python src/train.py
+python src/evaluate_test.py
 ```
 4. Run interactive inference
 ```bash
