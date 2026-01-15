@@ -190,7 +190,6 @@ Without this, the model will not be trained using GPU.
 
 ## Inference On Custom News Articles
 
-
 The project supports interactive inference on user-provided news.
 
 Run:
