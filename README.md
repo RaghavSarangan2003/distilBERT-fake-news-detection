@@ -136,28 +136,6 @@ The model generalizes well and shows stable validation performance with minimal 
 
 ---
 
-## Inference On Custom News Articles
-
-
-The project supports interactive inference on user-provided news.
-
-Run:
-```bash
-python predict.py
-
-```
-### Recommended input format
-
-```bash
-<Headline>
-<Article text (multiple sentences)>
-```
-
-### Note:
-Headline-only inputs may result in overconfident but unreliable predictions.
-The model performs best when provided with headline plus contextual article text, consistent with the training data.
-
----
 ## System Specifications Used For Training
 
 The training of this model was performed with the following system specifications:
@@ -207,6 +185,30 @@ You can find more information in the official PyTorch website regarding compatib
 - NVIDIA toolkit archive: https://developer.nvidia.com/cuda-toolkit-archive
 
 Without this, the model will not be trained using GPU.
+
+---
+
+## Inference On Custom News Articles
+
+
+The project supports interactive inference on user-provided news.
+
+Run:
+```bash
+python predict.py
+
+```
+### Recommended input format
+
+```bash
+<Headline>
+<Article text (multiple sentences)>
+```
+
+### Note:
+Headline-only inputs may result in overconfident but unreliable predictions.
+The model performs best when provided with headline plus contextual article text, consistent with the training data.
+
 
 ---
 ## Streamlit Web Application
