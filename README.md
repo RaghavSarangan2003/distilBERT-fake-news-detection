@@ -343,7 +343,7 @@ To mitigate this risk, a confidence-based abstention mechanism was introduced du
 
 
 
-### 6. Confidence-Based Abstention Trade-Off
+### 6. Confidence-Based Abstention
 
 Predictions with confidence below a fixed threshold (0.8) are labeled as `UNCERTAIN` to avoid overconfident decisions 
 on ambiguous inputs.
