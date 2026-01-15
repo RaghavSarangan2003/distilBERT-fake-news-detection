@@ -3,6 +3,7 @@ Script for inference on custom news articles given by user.
 """
 
 import torch
+import sys
 import config
 from transformers import DistilBertTokenizerFast, DistilBertForSequenceClassification
 
@@ -36,21 +37,15 @@ def predict_news(text):
 
     label = "REAL" if prediction == 1 else "FAKE"
     confidence = probs[0][prediction].item()
+    if confidence < 0.8:
+        label = "UNCERTAIN"
 
     return label, confidence
 
 
 if __name__ == "__main__":
-    print("\nEnter a news article (press Enter twice to finish):\n")
-
-    lines = []
-    while True:
-        line = input()
-        if line.strip() == "":
-            break
-        lines.append(line)
-
-    news_text = " ".join(lines)
+    print("\nPaste the full article. Press Ctrl+Z + Enter (Windows) or Ctrl+D (Linux/macOS) when done:\n")
+    news_text = sys.stdin.read().strip()
 
     label, confidence = predict_news(news_text)
 

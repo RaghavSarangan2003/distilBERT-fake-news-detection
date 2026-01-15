@@ -11,12 +11,11 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 
 # Data paths
 MODEL_PATH = BASE_DIR / "best_model"
-RAW_DATA_DIR = BASE_DIR / "data" / "raw"
-PROCESSED_DATA_DIR = BASE_DIR / "data" / "processed"
-raw_csv_path = RAW_DATA_DIR / "news.csv"
-train_csv_path = PROCESSED_DATA_DIR / "train.csv"
-validation_csv_path = PROCESSED_DATA_DIR / "val.csv"
-test_csv_path = PROCESSED_DATA_DIR / "test.csv"
+DATASET_DIR = BASE_DIR / "dataset"
+raw_csv_path = DATASET_DIR / "raw.csv"
+train_csv_path = DATASET_DIR / "train.csv"
+validation_csv_path = DATASET_DIR / "val.csv"
+test_csv_path = DATASET_DIR / "test.csv"
 
 # Hyper-parameters
 
